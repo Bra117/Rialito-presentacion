@@ -1,6 +1,6 @@
 # Rialito — Presentación del proyecto
 
-Sitio de presentación de **Rialito**, una app de finanzas personales hecha para la realidad venezolana: ahorro en bolívares y dólares, tasas BCV / Euro / Binance en vivo, metas, gastos, autopréstamos, inversiones y comparación de precios entre comercios.
+Sitio de presentación de **Rialito**, una app de finanzas personales hecha para la realidad venezolana: ahorro en bolívares y dólares, tasas BCV / Euro / Binance en vivo, metas, gastos, préstamos, deudas, autopréstamos, inversiones, historial financiero y comparación de precios entre comercios.
 
 🌐 **En vivo:** https://rialito.webtrader.trade
 🖥️ **Probar la app en la web:** https://rialito.webtrader.trade/app/

@@ -7,7 +7,7 @@ export const translations = {
       titleLine1: "Tus ahorros, metas y gastos —",
       titleLine2: "bajo control real.",
       lead: "Gestor de finanzas personales para registrar ahorros, seguir tu patrimonio neto, controlar gastos fijos y hormiga, y consultar tasas de cambio en tiempo real.",
-      pills: ["🧭 Plan de Gastos", "🎯 Metas de Ahorro","🏪 Compara comercios", "💸 Auto-Préstamos", "📈 Inversiones", "💱 Tasas en Vivo"],
+      pills: ["🧭 Plan de Gastos", "🎯 Metas de Ahorro", "💳 Deudas y Préstamos", "🏪 Compara comercios", "💸 Auto-Préstamos", "📈 Inversiones", "💱 Tasas en Vivo"],
       langPill: "🌐 ES / EN",
       downloadBtn: "📲 Descargar la app",
       soon: "ANDROID",
@@ -59,7 +59,17 @@ export const translations = {
         {
           icon: "🧾",
           title: "Gastos Fijos y Hormiga",
-          desc: "Categoriza gastos con conversión dinámica de monedas (BCV, Euro, Binance) y visualiza la distribución por categoría.",
+          desc: "Edita cualquier gasto incluso ya pagado, paga fijos por partes ('En proceso'), suma ingresos extras al monto neto y convierte monedas (BCV, Euro, Binance, Banco o manual) en vivo.",
+        },
+        {
+          icon: "💳",
+          title: "Préstamos y Deudas (Me deben / Debo)",
+          desc: "Anota lo que prestaste y las deudas que debes con acreedor, motivo, monto en USD (Binance, BCV, Banco), Euro o Bs, fecha límite, abonos parciales y recordatorios.",
+        },
+        {
+          icon: "📜",
+          title: "Historial Financiero & Modo Recuperación",
+          desc: "Consulta en un solo lugar cuánto invertiste, perdiste (incluyendo comisiones P2P), recuperaste, ahorraste y pagaste en deudas o gastos. Si pierdes en una inversión, prioriza recuperar antes de ahorrar.",
         },
         {
           icon: "💸",
@@ -111,7 +121,7 @@ export const translations = {
       titleLine1: "Your savings, goals, and expenses —",
       titleLine2: "under real control.",
       lead: "Personal finance manager to track savings, follow your net worth, control fixed and small daily expenses, and check real-time exchange rates.",
-      pills: ["🧭 Spending Plan", "🎯 Savings Goals","🏪 Compare stores", "💸 Self-Loans", "📈 Investments", "💱 Live Rates"],
+      pills: ["🧭 Spending Plan", "🎯 Savings Goals", "💳 Debts & Loans", "🏪 Compare stores", "💸 Self-Loans", "📈 Investments", "💱 Live Rates"],
       langPill: "🌐 ES / EN",
       downloadBtn: "📲 Download the app",
       soon: "ANDROID",
@@ -163,7 +173,17 @@ export const translations = {
         {
           icon: "🧾",
           title: "Fixed & Small Daily Expenses",
-          desc: "Categorize expenses with dynamic currency conversion (BCV, Euro, Binance) and view the distribution by category.",
+          desc: "Edit any expense even after it's paid, pay fixed bills in parts ('In progress'), add extra income to your net total, and convert currencies (BCV, Euro, Binance, Bank, or manual) live.",
+        },
+        {
+          icon: "💳",
+          title: "Loans & Debts (Owed to me / I owe)",
+          desc: "Track money you lent and debts you owe with creditor, reason, amount in USD (Binance, BCV, Bank), Euro or Bs, due date, partial payments, and reminders.",
+        },
+        {
+          icon: "📜",
+          title: "Financial History & Recovery Mode",
+          desc: "See in one place how much you invested, lost (including P2P fees), recovered, saved, and paid in debts or expenses. After an investment loss, priority shifts to recovering before saving.",
         },
         {
           icon: "💸",
