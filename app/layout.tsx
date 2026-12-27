@@ -12,15 +12,15 @@ export const metadata: Metadata = {
     canonical: "https://rialito.webtrader.trade/",
   },
   icons: {
-    icon: "/icon.png?v=2",
-    apple: "/icon.png?v=2",
+    icon: "/icon.png?v=3",
+    apple: "/icon.png?v=3",
   },
   openGraph: {
     type: "website",
     url: "https://rialito.webtrader.trade/",
     title: "Rialito — Gestor Inteligente de Finanzas y Metas",
     description,
-    images: ["https://rialito.webtrader.trade/icon.png?v=2"],
+    images: ["https://rialito.webtrader.trade/icon.png?v=3"],
     locale: "es_ES",
   },
   twitter: {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Rialito — Gestor Inteligente de Finanzas y Metas",
     description:
       "App móvil de finanzas personales: ahorro, gastos, auto-préstamos, inversiones y tasas de cambio en tiempo real.",
-    images: ["https://rialito.webtrader.trade/icon.png?v=2"],
+    images: ["https://rialito.webtrader.trade/icon.png?v=3"],
   },
 };
 
@@ -50,7 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               operatingSystem: "Android, iOS, Web",
               description,
               url: "https://rialito.webtrader.trade/",
-              image: "https://rialito.webtrader.trade/icon.png?v=2",
+              image: "https://rialito.webtrader.trade/icon.png?v=3",
               author: {
                 "@type": "Person",
                 name: "Airan Bracamonte",
