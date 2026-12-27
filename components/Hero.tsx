@@ -10,7 +10,7 @@ export default function Hero() {
   return (
     <section className="hero">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="icon" src="/icon.png" alt="Rialito icon" />
+      <img className="icon" src="/icon.png?v=2" alt="Rialito icon" />
       <h1>
         {t.hero.titleLine1}
         <br />
